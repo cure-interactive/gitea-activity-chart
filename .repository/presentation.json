@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Desktop app for querying Gitea activity and visualizing activity counts over time.",
+  "icon": "icon.png"
+}
